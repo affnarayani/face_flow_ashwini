@@ -852,7 +852,10 @@
         "posted": true
     },
     {
-        "topic": "The Enforcement Directorate's arrest and attachment powers explained"
+        "topic": "The Enforcement Directorate's arrest and attachment powers explained",
+        "content_generated": true,
+        "image_generated": false,
+        "posted": false
     },
     {
         "topic": "Common mistakes that turn a routine GST notice into a full dispute"
