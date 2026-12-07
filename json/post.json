@@ -1,14 +1,14 @@
 {
-    "title": "Choosing between the housing regulator and the consumer forum",
-    "p1": "Bought a property and your builder isn't delivering on promises?\n\nBefore filing a complaint, there's one decision that could significantly affect your case: Should you approach the housing regulator or the consumer forum?\n\nMany homebuyers assume these two authorities do exactly the same job. They don't.",
-    "p2": "Here's something many buyers overlook: You may have the option to approach either authority, depending on the nature of your grievance and applicable legal provisions.\n\nThe housing regulator (RERA in India) primarily addresses real estate-specific issues, such as project delays, registration violations, and failure to meet statutory obligations.\n\nThe consumer forum addresses broader consumer grievances, including unfair trade practices, deficient services, and compensation claims.",
-    "p3": "The practical difference? If your main concern is a builder violating RERA obligations, the housing regulator may be a suitable route. If you're seeking relief for deficient service or unfair treatment, the consumer forum may be worth considering.\n\nInterestingly, a homebuyer can sometimes pursue remedies under consumer protection law even when RERA applies. However, the nature of the dispute, available remedies, and applicable legal restrictions matter.\n\nDon't choose a forum simply because someone recommended it. Match your grievance to the relief you actually need.",
-    "conclusion": "If a builder delays possession or refuses to refund your money, which route would you consider first: RERA or the consumer forum? And why?",
+    "title": "Enforcing a foreign arbitral award in Indian courts",
+    "p1": "Winning an arbitration case against an Indian business sounds like the hard part. But what happens when you actually want to collect the money?\n\nSurprisingly, a foreign arbitral award does not automatically translate into payment in India.",
+    "p2": "Here is something many people overlook: Indian courts generally do not rehear the entire dispute when asked to enforce a foreign arbitral award.\n\nUnder Part II of the Arbitration and Conciliation Act, 1996, India recognises and enforces qualifying foreign awards under the New York Convention and the Geneva Convention framework.",
+    "p3": "The process is more about checking legal requirements than reconsidering who was right or wrong.\n\nThe enforcing party must establish that the award qualifies for enforcement and provide the required documents, including the authenticated award and arbitration agreement.\n\nThe other party can resist enforcement, but only on limited statutory grounds under Section 48. These include serious procedural defects, an invalid arbitration agreement, and conflict with India's public policy.\n\nHere is the practical takeaway: a foreign award is not an opportunity for the losing party to get a second trial in India. The enforcement stage has a deliberately limited scope.",
+    "conclusion": "Should Indian courts take an even stricter approach towards parties trying to resist enforcement of foreign arbitral awards, or should the existing safeguards be sufficient? What do you think?",
     "keywords": [
-        "RERA",
-        "ConsumerProtection",
-        "HomebuyersRights",
-        "RealEstateLaw",
-        "LegalAwareness"
+        "InternationalArbitration",
+        "ForeignArbitralAwards",
+        "IndianCourts",
+        "ArbitrationLaw",
+        "DisputeResolution"
     ]
 }
