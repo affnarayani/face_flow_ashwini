@@ -900,7 +900,10 @@
         "posted": true
     },
     {
-        "topic": "Transfer of criminal cases - grounds courts accept"
+        "topic": "Transfer of criminal cases - grounds courts accept",
+        "content_generated": true,
+        "image_generated": false,
+        "posted": false
     },
     {
         "topic": "Liability for autonomous vehicle accidents - the existing gaps"
