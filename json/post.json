@@ -1,14 +1,14 @@
 {
-    "title": "Transfer of criminal cases - grounds courts accept",
-    "p1": "Can a criminal case be moved to another court simply because the accused believes they won't get a fair trial?\n\nNot quite. Courts take requests to transfer criminal cases seriously, but personal discomfort or dissatisfaction with the judge is rarely enough.",
-    "p2": "Here's something many people don't realise: a transfer may be granted even without proof that the judge is actually biased. A genuine and reasonable concern about whether justice can be delivered fairly may be sufficient, depending on the law and circumstances.",
-    "p3": "Courts generally consider grounds such as a real risk of prejudice, threats to witnesses, serious security concerns, conflicts of interest, local hostility, or circumstances that could undermine public confidence in a fair trial.\n\nBut there's a catch. A transfer application must be supported by credible facts, not speculation, rumours, or an attempt to delay proceedings.\n\nThe practical takeaway? Document specific incidents, preserve relevant evidence, and explain clearly why the current court cannot reasonably provide a fair trial. The legal test and procedure depend on the jurisdiction.",
-    "conclusion": "What do you think should carry more weight when deciding whether to transfer a criminal case: proven judicial bias or a reasonable fear that justice may not be impartial?",
+    "title": "Liability for autonomous vehicle accidents - the existing gaps",
+    "p1": "When a self-driving car crashes, your first instinct is to blame the person sitting behind the wheel.",
+    "p2": "Except, in many cases, nobody is actually driving.",
+    "p3": "Current laws still treat vehicles like traditional cars operated by humans. When a fully autonomous system fails on the highway, figuring out whether the fault lies with the software engineer, the hardware manufacturer, or the car owner turns into a massive legal gray area. Most insurance policies simply are not built for a world where code makes split-second driving decisions instead of people.",
+    "conclusion": "If a driverless car causes an accident on your street tomorrow, who do you think should be held legally responsible?",
     "keywords": [
-        "CriminalLaw",
-        "TransferOfCases",
-        "FairTrial",
-        "JudicialIndependence",
-        "LegalRights"
+        "AutonomousVehicles",
+        "FutureOfTech",
+        "LegalLiability",
+        "TechTrends",
+        "Innovation"
     ]
 }
